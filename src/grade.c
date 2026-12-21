@@ -73,5 +73,9 @@ void swap(int *x, int *y)
 /* ===== Level 5:泡沫排序 ===== */
 void bubble_sort(int a[], int n)
 {
-    /* TODO: 兩層迴圈,相鄰兩數比較,前面比較大就呼叫 swap(&a[j], &a[j+1]) */
+    int i, j;
+    for (i = 0; i < n - 1; i++)
+        for (j = 0; j < n - 1 - i; j++)
+            if (a[j] > a[j + 1])
+                swap(&a[j], &a[j + 1]);
 }
