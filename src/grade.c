@@ -65,7 +65,9 @@ void swap_by_value(int x, int y)
 
 void swap(int *x, int *y)
 {
-    /* TODO: 用指標交換兩個變數的值 */
+    int t = *x;
+    *x = *y;
+    *y = t;
 }
 
 /* ===== Level 5:泡沫排序 ===== */
