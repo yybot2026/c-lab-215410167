@@ -3,3 +3,4 @@ test_runner
 *.o
 .DS_Store
 __pycache__/
+bonus
